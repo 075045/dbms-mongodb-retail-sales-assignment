@@ -1,0 +1,162 @@
+[
+  {
+    "_id": "P001",
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "unitPrice": -799,
+    "stockQty": 120,
+    "active": true
+  },
+  {
+    "_id": "P002",
+    "name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "unitPrice": "1899",
+    "stockQty": 65,
+    "active": true
+  },
+  {
+    "_id": "P003",
+    "name": "USB-C Hub",
+    "category": "Electronics",
+    "unitPrice": 1499,
+    "stockQty": 80,
+    "active": true
+  },
+  {
+    "_id": "P004",
+    "name": "Notebook Set",
+    "category": "Stationery",
+    "unitPrice": 249,
+    "stockQty": 300,
+    "active": true
+  },
+  {
+    "_id": "P005",
+    "name": "Gel Pen Pack",
+    "category": "Stationery",
+    "unitPrice": 129,
+    "stockQty": 500,
+    "active": true
+  },
+  {
+    "_id": "P006",
+    "name": "Desk Organizer",
+    "category": "Stationery",
+    "unitPrice": 499,
+    "stockQty": 150,
+    "active": true
+  },
+  {
+    "_id": "P007",
+    "name": "Steel Bottle",
+    "category": "Home & Living",
+    "unitPrice": 599,
+    "stockQty": 180,
+    "active": true
+  },
+  {
+    "_id": "P008",
+    "name": "Ceramic Mug",
+    "category": "Home & Living",
+    "unitPrice": 349,
+    "stockQty": 220,
+    "active": true
+  },
+  {
+    "_id": "P009",
+    "name": "Cotton Bedsheet",
+    "category": "Home & Living",
+    "unitPrice": 1299,
+    "stockQty": 75,
+    "active": true
+  },
+  {
+    "_id": "P010",
+    "name": "Running Shoes",
+    "category": "Fashion",
+    "unitPrice": 2499,
+    "stockQty": 55,
+    "active": true
+  },
+  {
+    "_id": "P011",
+    "name": "Casual T-Shirt",
+    "category": "Fashion",
+    "unitPrice": 699,
+    "stockQty": 140,
+    "active": true
+  },
+  {
+    "_id": "P012",
+    "name": "Backpack",
+    "category": "Fashion",
+    "unitPrice": 1599,
+    "stockQty": 90,
+    "active": true
+  },
+  {
+    "_id": "P013",
+    "name": "Yoga Mat",
+    "category": "Sports",
+    "unitPrice": 899,
+    "stockQty": 100,
+    "active": true
+  },
+  {
+    "_id": "P014",
+    "name": "Skipping Rope",
+    "category": "Sports",
+    "unitPrice": 299,
+    "stockQty": 160,
+    "active": true
+  },
+  {
+    "_id": "P015",
+    "name": "Resistance Bands",
+    "category": "Sports",
+    "unitPrice": 549,
+    "stockQty": 130,
+    "active": true
+  },
+  {
+    "_id": "P016",
+    "name": "Face Wash",
+    "category": "Personal Care",
+    "unitPrice": 199,
+    "stockQty": 250,
+    "active": true
+  },
+  {
+    "_id": "P017",
+    "name": "Shampoo",
+    "category": "Personal Care",
+    "unitPrice": 349,
+    "stockQty": 210,
+    "active": true
+  },
+  {
+    "_id": "P018",
+    "name": "Sunscreen",
+    "category": "Personal Care",
+    "unitPrice": 499,
+    "stockQty": 190,
+    "active": true
+  },
+  {
+    "_id": "P019",
+    "name": "Coffee Beans",
+    "category": "Grocery",
+    "unitPrice": 449,
+    "stockQty": 170,
+    "active": true
+  },
+  {
+    "_id": "P020",
+    "name": "Green Tea",
+    "category": "Grocery",
+    "unitPrice": 299,
+    "stockQty": 200,
+    "active": true
+  }
+]

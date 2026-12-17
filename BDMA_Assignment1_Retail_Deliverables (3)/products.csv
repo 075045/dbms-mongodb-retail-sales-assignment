@@ -1,0 +1,21 @@
+_id,name,category,unitPrice,stockQty,active
+P001,Wireless Mouse,Electronics,799,120,True
+P002,Bluetooth Speaker,Electronics,1899,65,True
+P003,USB-C Hub,Electronics,1499,80,True
+P004,Notebook Set,Stationery,249,300,True
+P005,Gel Pen Pack,Stationery,129,500,True
+P006,Desk Organizer,Stationery,499,150,True
+P007,Steel Bottle,Home & Living,599,180,True
+P008,Ceramic Mug,Home & Living,349,220,True
+P009,Cotton Bedsheet,Home & Living,1299,75,True
+P010,Running Shoes,Fashion,2499,55,True
+P011,Casual T-Shirt,Fashion,699,140,True
+P012,Backpack,Fashion,1599,90,True
+P013,Yoga Mat,Sports,899,100,True
+P014,Skipping Rope,Sports,299,160,True
+P015,Resistance Bands,Sports,549,130,True
+P016,Face Wash,Personal Care,199,250,True
+P017,Shampoo,Personal Care,349,210,True
+P018,Sunscreen,Personal Care,499,190,True
+P019,Coffee Beans,Grocery,449,170,True
+P020,Green Tea,Grocery,299,200,True

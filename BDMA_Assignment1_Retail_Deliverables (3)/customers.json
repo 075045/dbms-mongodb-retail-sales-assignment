@@ -1,0 +1,362 @@
+[
+  {
+    "_id": "C001",
+    "name": "Customer 001",
+    "email": "customer001@example.com",
+    "phone": "+91-9895822412",
+    "city": "Delhi",
+    "segment": "Regular",
+    "createdAt": "2025-01-08"
+  },
+  {
+    "_id": "C002",
+    "name": "Customer 002",
+    "email": "customer002@example.com",
+    "phone": "+91-9824942603",
+    "city": "Gurugram",
+    "segment": "Premium",
+    "createdAt": "2025-01-15"
+  },
+  {
+    "_id": "C003",
+    "name": "Customer 003",
+    "email": "customer003@example.com",
+    "phone": "+91-9813356886",
+    "city": "Noida",
+    "segment": "New",
+    "createdAt": "2025-01-22"
+  },
+  {
+    "_id": "C004",
+    "name": "Customer 004",
+    "email": "customer004@example.com",
+    "phone": "+91-9846913810",
+    "city": "Jaipur",
+    "segment": "Regular",
+    "createdAt": "2025-01-29"
+  },
+  {
+    "_id": "C005",
+    "name": "Customer 005",
+    "email": "customer005@example.com",
+    "phone": "+91-9842868828",
+    "city": "Lucknow",
+    "segment": "Premium",
+    "createdAt": "2025-02-05"
+  },
+  {
+    "_id": "C006",
+    "name": "Customer 006",
+    "email": "customer006@example.com",
+    "phone": "+91-9839958838",
+    "city": "Chandigarh",
+    "segment": "New",
+    "createdAt": "2025-02-12"
+  },
+  {
+    "_id": "C007",
+    "name": "Customer 007",
+    "email": "customer007@example.com",
+    "phone": "+91-9828728463",
+    "city": "Delhi",
+    "segment": "Regular",
+    "createdAt": "2025-02-19"
+  },
+  {
+    "_id": "C008",
+    "name": "Customer 008",
+    "email": "customer008@example.com",
+    "phone": "+91-9823756669",
+    "city": "Gurugram",
+    "segment": "Premium",
+    "createdAt": "2025-02-26"
+  },
+  {
+    "_id": "C009",
+    "name": "Customer 009",
+    "email": "customer009@example.com",
+    "phone": "+91-9883197857",
+    "city": "Noida",
+    "segment": "New",
+    "createdAt": "2025-03-05"
+  },
+  {
+    "_id": "C010",
+    "name": "Customer 010",
+    "email": "customer010@example.com",
+    "phone": "+91-9821668732",
+    "city": "Jaipur",
+    "segment": "Regular",
+    "createdAt": "2025-03-12"
+  },
+  {
+    "_id": "C011",
+    "name": "Customer 011",
+    "email": "customer011@example.com",
+    "phone": "+91-9889254563",
+    "city": "Lucknow",
+    "segment": "Premium",
+    "createdAt": "2025-03-19"
+  },
+  {
+    "_id": "C012",
+    "name": "Customer 012",
+    "email": "customer012@example.com",
+    "phone": "+91-9866629388",
+    "city": "Chandigarh",
+    "segment": "New",
+    "createdAt": "2025-03-26"
+  },
+  {
+    "_id": "C013",
+    "name": "Customer 013",
+    "email": "customer013@example.com",
+    "phone": "+91-9814265799",
+    "city": "Delhi",
+    "segment": "Regular",
+    "createdAt": "2025-04-02"
+  },
+  {
+    "_id": "C014",
+    "name": "Customer 014",
+    "email": "customer014@example.com",
+    "phone": "+91-9813999315",
+    "city": "Gurugram",
+    "segment": "Premium",
+    "createdAt": "2025-04-09"
+  },
+  {
+    "_id": "C015",
+    "name": "Customer 015",
+    "email": "customer015@example.com",
+    "phone": "+91-9822575562",
+    "city": "Noida",
+    "segment": "New",
+    "createdAt": "2025-04-16"
+  },
+  {
+    "_id": "C016",
+    "name": "Customer 016",
+    "email": "customer016@example.com",
+    "phone": "+91-9839345092",
+    "city": "Jaipur",
+    "segment": "Regular",
+    "createdAt": "2025-04-23"
+  },
+  {
+    "_id": "C017",
+    "name": "Customer 017",
+    "email": "customer017@example.com",
+    "phone": "+91-9841227216",
+    "city": "Lucknow",
+    "segment": "Premium",
+    "createdAt": "2025-04-30"
+  },
+  {
+    "_id": "C018",
+    "name": "Customer 018",
+    "email": "customer018@example.com",
+    "phone": "+91-9877827638",
+    "city": "Chandigarh",
+    "segment": "New",
+    "createdAt": "2025-05-07"
+  },
+  {
+    "_id": "C019",
+    "name": "Customer 019",
+    "email": "customer019@example.com",
+    "phone": "+91-9890801586",
+    "city": "Delhi",
+    "segment": "Regular",
+    "createdAt": "2025-05-14"
+  },
+  {
+    "_id": "C020",
+    "name": "Customer 020",
+    "email": "customer020@example.com",
+    "phone": "+91-9813561597",
+    "city": "Gurugram",
+    "segment": "Premium",
+    "createdAt": "2025-05-21"
+  },
+  {
+    "_id": "C021",
+    "name": "Customer 021",
+    "email": "customer021@example.com",
+    "phone": "+91-9885329037",
+    "city": "Noida",
+    "segment": "New",
+    "createdAt": "2025-05-28"
+  },
+  {
+    "_id": "C022",
+    "name": "Customer 022",
+    "email": "customer022@example.com",
+    "phone": "+91-9836687537",
+    "city": "Jaipur",
+    "segment": "Regular",
+    "createdAt": "2025-06-04"
+  },
+  {
+    "_id": "C023",
+    "name": "Customer 023",
+    "email": "customer023@example.com",
+    "phone": "+91-9897226012",
+    "city": "Lucknow",
+    "segment": "Premium",
+    "createdAt": "2025-06-11"
+  },
+  {
+    "_id": "C024",
+    "name": "Customer 024",
+    "email": "customer024@example.com",
+    "phone": "+91-9883140807",
+    "city": "Chandigarh",
+    "segment": "New",
+    "createdAt": "2025-06-18"
+  },
+  {
+    "_id": "C025",
+    "name": "Customer 025",
+    "email": "customer025@example.com",
+    "phone": "+91-9866306997",
+    "city": "Delhi",
+    "segment": "Regular",
+    "createdAt": "2025-06-25"
+  },
+  {
+    "_id": "C026",
+    "name": "Customer 026",
+    "email": "customer026@example.com",
+    "phone": "+91-9839587039",
+    "city": "Gurugram",
+    "segment": "Premium",
+    "createdAt": "2025-07-02"
+  },
+  {
+    "_id": "C027",
+    "name": "Customer 027",
+    "email": "customer027@example.com",
+    "phone": "+91-9870291817",
+    "city": "Noida",
+    "segment": "New",
+    "createdAt": "2025-07-09"
+  },
+  {
+    "_id": "C028",
+    "name": "Customer 028",
+    "email": "customer028@example.com",
+    "phone": "+91-9889089901",
+    "city": "Jaipur",
+    "segment": "Regular",
+    "createdAt": "2025-07-16"
+  },
+  {
+    "_id": "C029",
+    "name": "Customer 029",
+    "email": "customer029@example.com",
+    "phone": "+91-9847338124",
+    "city": "Lucknow",
+    "segment": "Premium",
+    "createdAt": "2025-07-23"
+  },
+  {
+    "_id": "C030",
+    "name": "Customer 030",
+    "email": "customer030@example.com",
+    "phone": "+91-9810872248",
+    "city": "Chandigarh",
+    "segment": "New",
+    "createdAt": "2025-07-30"
+  },
+  {
+    "_id": "C031",
+    "name": "Customer 031",
+    "email": "customer031@example.com",
+    "phone": "+91-9831429110",
+    "city": "Delhi",
+    "segment": "Regular",
+    "createdAt": "2025-08-06"
+  },
+  {
+    "_id": "C032",
+    "name": "Customer 032",
+    "email": "customer032@example.com",
+    "phone": "+91-9866722344",
+    "city": "Gurugram",
+    "segment": "Premium",
+    "createdAt": "2025-08-13"
+  },
+  {
+    "_id": "C033",
+    "name": "Customer 033",
+    "email": "customer033@example.com",
+    "phone": "+91-9855667651",
+    "city": "Noida",
+    "segment": "New",
+    "createdAt": "2025-08-20"
+  },
+  {
+    "_id": "C034",
+    "name": "Customer 034",
+    "email": "customer034@example.com",
+    "phone": "+91-9847295260",
+    "city": "Jaipur",
+    "segment": "Regular",
+    "createdAt": "2025-08-27"
+  },
+  {
+    "_id": "C035",
+    "name": "Customer 035",
+    "email": "customer035@example.com",
+    "phone": "+91-9830868105",
+    "city": "Lucknow",
+    "segment": "Premium",
+    "createdAt": "2025-09-03"
+  },
+  {
+    "_id": "C036",
+    "name": "Customer 036",
+    "email": "customer036@example.com",
+    "phone": "+91-9838898923",
+    "city": "Chandigarh",
+    "segment": "New",
+    "createdAt": "2025-09-10"
+  },
+  {
+    "_id": "C037",
+    "name": "Customer 037",
+    "email": "customer037@example.com",
+    "phone": "+91-9855176955",
+    "city": "Delhi",
+    "segment": "Regular",
+    "createdAt": "2025-09-17"
+  },
+  {
+    "_id": "C038",
+    "name": "Customer 038",
+    "email": "customer038@example.com",
+    "phone": "+91-9823718431",
+    "city": "Gurugram",
+    "segment": "Premium",
+    "createdAt": "2025-09-24"
+  },
+  {
+    "_id": "C039",
+    "name": "Customer 039",
+    "email": "customer039@example.com",
+    "phone": "+91-9822448136",
+    "city": "Noida",
+    "segment": "New",
+    "createdAt": "2025-10-01"
+  },
+  {
+    "_id": "C040",
+    "name": "Customer 040",
+    "email": "customer040@example.com",
+    "phone": "+91-9860992979",
+    "city": "Jaipur",
+    "segment": "Regular",
+    "createdAt": "2025-10-08"
+  }
+]

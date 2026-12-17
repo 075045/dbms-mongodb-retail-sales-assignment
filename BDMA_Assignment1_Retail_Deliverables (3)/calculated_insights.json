@@ -1,0 +1,143 @@
+{
+  "paid_orders": 107,
+  "paid_revenue": 317791,
+  "avg_paid_order_value": 2970.01,
+  "top_products": [
+    {
+      "productId": "P013",
+      "name": "Yoga Mat",
+      "units": 37
+    },
+    {
+      "productId": "P004",
+      "name": "Notebook Set",
+      "units": 32
+    },
+    {
+      "productId": "P015",
+      "name": "Resistance Bands",
+      "units": 31
+    },
+    {
+      "productId": "P018",
+      "name": "Sunscreen",
+      "units": 28
+    },
+    {
+      "productId": "P020",
+      "name": "Green Tea",
+      "units": 28
+    }
+  ],
+  "category_revenue": [
+    {
+      "category": "Fashion",
+      "revenue": 97644
+    },
+    {
+      "category": "Electronics",
+      "revenue": 56363
+    },
+    {
+      "category": "Sports",
+      "revenue": 55963
+    },
+    {
+      "category": "Home & Living",
+      "revenue": 48589
+    },
+    {
+      "category": "Personal Care",
+      "revenue": 26328
+    },
+    {
+      "category": "Grocery",
+      "revenue": 20046
+    },
+    {
+      "category": "Stationery",
+      "revenue": 15908
+    }
+  ],
+  "top_customers": [
+    {
+      "customerId": "C005",
+      "name": "Customer 005",
+      "spend": 22770
+    },
+    {
+      "customerId": "C028",
+      "name": "Customer 028",
+      "spend": 19514
+    },
+    {
+      "customerId": "C040",
+      "name": "Customer 040",
+      "spend": 18434
+    },
+    {
+      "customerId": "C010",
+      "name": "Customer 010",
+      "spend": 17532
+    },
+    {
+      "customerId": "C018",
+      "name": "Customer 018",
+      "spend": 17029
+    }
+  ],
+  "best_month": {
+    "month": "2025-04",
+    "revenue": 46184
+  },
+  "monthly_revenue": [
+    {
+      "month": "2025-01",
+      "revenue": 30016
+    },
+    {
+      "month": "2025-02",
+      "revenue": 36555
+    },
+    {
+      "month": "2025-03",
+      "revenue": 27217
+    },
+    {
+      "month": "2025-04",
+      "revenue": 46184
+    },
+    {
+      "month": "2025-05",
+      "revenue": 10530
+    },
+    {
+      "month": "2025-06",
+      "revenue": 25034
+    },
+    {
+      "month": "2025-07",
+      "revenue": 19102
+    },
+    {
+      "month": "2025-08",
+      "revenue": 23106
+    },
+    {
+      "month": "2025-09",
+      "revenue": 26222
+    },
+    {
+      "month": "2025-10",
+      "revenue": 11425
+    },
+    {
+      "month": "2025-11",
+      "revenue": 22540
+    },
+    {
+      "month": "2025-12",
+      "revenue": 39860
+    }
+  ]
+}

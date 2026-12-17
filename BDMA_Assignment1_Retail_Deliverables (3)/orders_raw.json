@@ -1,0 +1,3882 @@
+[
+  {
+    "_id": "O0001",
+    "customerId": "C007",
+    "orderDate": "15/01/2025",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P020",
+        "productName": "Green Tea",
+        "quantity": 2,
+        "unitPrice": 299,
+        "lineTotal": 598
+      },
+      {
+        "productId": "P002",
+        "productName": "Bluetooth Speaker",
+        "quantity": 3,
+        "unitPrice": 1899,
+        "lineTotal": 5697
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 6245,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0002",
+    "customerId": "C036",
+    "orderDate": "2025-05-31",
+    "status": "PENDING",
+    "items": [
+      {
+        "productId": "P020",
+        "productName": "Green Tea",
+        "quantity": 2,
+        "unitPrice": 299,
+        "lineTotal": 598
+      },
+      {
+        "productId": "P019",
+        "productName": "Coffee Beans",
+        "quantity": 1,
+        "unitPrice": 449,
+        "lineTotal": 449
+      },
+      {
+        "productId": "P003",
+        "productName": "USB-C Hub",
+        "quantity": 1,
+        "unitPrice": 1499,
+        "lineTotal": 1499
+      }
+    ],
+    "discount": 0,
+    "totalAmount": "2546",
+    "currency": "INR"
+  },
+  {
+    "_id": "O0003",
+    "customerId": "C999",
+    "orderDate": "2025-07-14",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P015",
+        "productName": "Resistance Bands",
+        "quantity": 3,
+        "unitPrice": 549,
+        "lineTotal": 1647
+      },
+      {
+        "productId": "P012",
+        "productName": "Backpack",
+        "quantity": 1,
+        "unitPrice": 1599,
+        "lineTotal": 1599
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 3246,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0004",
+    "customerId": "C005",
+    "orderDate": "2025-11-08",
+    "status": "REFUNDED",
+    "items": [
+      {
+        "productId": "P006",
+        "productName": "Desk Organizer",
+        "quantity": 0,
+        "unitPrice": 499,
+        "lineTotal": 1497
+      },
+      {
+        "productId": "P008",
+        "productName": "Ceramic Mug",
+        "quantity": 1,
+        "unitPrice": 349,
+        "lineTotal": 349
+      },
+      {
+        "productId": "P015",
+        "productName": "Resistance Bands",
+        "quantity": 2,
+        "unitPrice": 549,
+        "lineTotal": 1098
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 2944,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0005",
+    "customerId": "C021",
+    "orderDate": "2025-01-29",
+    "status": "paid",
+    "items": [
+      {
+        "productId": "P002",
+        "productName": "Bluetooth Speaker",
+        "quantity": 2,
+        "unitPrice": 1899,
+        "lineTotal": 3798
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 3748,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0006",
+    "customerId": "C014",
+    "orderDate": "2025-12-02",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P013",
+        "productName": "Yoga Mat",
+        "quantity": 3,
+        "unitPrice": 899,
+        "lineTotal": 2697
+      },
+      {
+        "productId": "P015",
+        "productName": "Resistance Bands",
+        "quantity": 1,
+        "unitPrice": 549,
+        "lineTotal": 549
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 3246,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0007",
+    "customerId": "C038",
+    "orderDate": "2025-08-08",
+    "status": "PENDING",
+    "items": [
+      {
+        "productId": "P013",
+        "productName": "Yoga Mat",
+        "quantity": 2,
+        "unitPrice": 899,
+        "lineTotal": 1798
+      },
+      {
+        "productId": "P008",
+        "productName": "Ceramic Mug",
+        "quantity": 1,
+        "unitPrice": 349,
+        "lineTotal": 349
+      },
+      {
+        "productId": "P017",
+        "productName": "Shampoo",
+        "quantity": 2,
+        "unitPrice": 349,
+        "lineTotal": 698
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 2845,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0008",
+    "customerId": "C011",
+    "orderDate": "2025-12-15",
+    "status": "REFUNDED",
+    "items": [
+      {
+        "productId": "P020",
+        "productName": "Green Tea",
+        "quantity": 1,
+        "unitPrice": 299,
+        "lineTotal": 299
+      },
+      {
+        "productId": "P013",
+        "productName": "Yoga Mat",
+        "quantity": 2,
+        "unitPrice": 899,
+        "lineTotal": 1798
+      }
+    ],
+    "discount": 100,
+    "totalAmount": 1997,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0009",
+    "customerId": "C036",
+    "orderDate": "2025-01-06",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P004",
+        "productName": "Notebook Set",
+        "quantity": 3,
+        "unitPrice": 249,
+        "lineTotal": 747
+      },
+      {
+        "productId": "P018",
+        "productName": "Sunscreen",
+        "quantity": 2,
+        "unitPrice": 499,
+        "lineTotal": 998
+      },
+      {
+        "productId": "P011",
+        "productName": "Casual T-Shirt",
+        "quantity": 1,
+        "unitPrice": 699,
+        "lineTotal": 699
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 2444,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0010",
+    "customerId": "C017",
+    "orderDate": "2025-09-14",
+    "status": "CANCELLED",
+    "items": [
+      {
+        "productId": "P017",
+        "productName": "Shampoo",
+        "quantity": 1,
+        "unitPrice": 349,
+        "lineTotal": 349
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 349,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0011",
+    "customerId": "C033",
+    "orderDate": "2025-11-08",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P005",
+        "productName": "Gel Pen Pack",
+        "quantity": 2,
+        "unitPrice": 129,
+        "lineTotal": 258
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 258,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0012",
+    "customerId": "C039",
+    "orderDate": "2025-06-15",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P001",
+        "productName": "Wireless Mouse",
+        "quantity": 1,
+        "unitPrice": 799,
+        "lineTotal": 799
+      },
+      {
+        "productId": "P012",
+        "productName": "Backpack",
+        "quantity": 2,
+        "unitPrice": 1599,
+        "lineTotal": 3198
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 3997,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0013",
+    "customerId": "C006",
+    "orderDate": "2025-09-06",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P018",
+        "productName": "Sunscreen",
+        "quantity": 1,
+        "unitPrice": 499,
+        "lineTotal": 499
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 499,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0014",
+    "customerId": "C017",
+    "orderDate": "2025-09-28",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P014",
+        "productName": "Skipping Rope",
+        "quantity": 1,
+        "unitPrice": 299,
+        "lineTotal": 299
+      },
+      {
+        "productId": "P018",
+        "productName": "Sunscreen",
+        "quantity": 3,
+        "unitPrice": 499,
+        "lineTotal": 1497
+      },
+      {
+        "productId": "P007",
+        "productName": "Steel Bottle",
+        "quantity": 3,
+        "unitPrice": 599,
+        "lineTotal": 1797
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 3593,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0015",
+    "customerId": "C029",
+    "orderDate": "2025-09-22",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P004",
+        "productName": "Notebook Set",
+        "quantity": 1,
+        "unitPrice": 249,
+        "lineTotal": 249
+      },
+      {
+        "productId": "P008",
+        "productName": "Ceramic Mug",
+        "quantity": 1,
+        "unitPrice": 349,
+        "lineTotal": 349
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 598,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0016",
+    "customerId": "C038",
+    "orderDate": "2025-04-23",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P003",
+        "productName": "USB-C Hub",
+        "quantity": 3,
+        "unitPrice": 1499,
+        "lineTotal": 4497
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 4497,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0017",
+    "customerId": "C005",
+    "orderDate": "2025-09-21",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P009",
+        "productName": "Cotton Bedsheet",
+        "quantity": 3,
+        "unitPrice": 1299,
+        "lineTotal": 3897
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 3847,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0018",
+    "customerId": "C016",
+    "orderDate": "2025-08-31",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P007",
+        "productName": "Steel Bottle",
+        "quantity": 1,
+        "unitPrice": 599,
+        "lineTotal": 599
+      },
+      {
+        "productId": "P004",
+        "productName": "Notebook Set",
+        "quantity": 3,
+        "unitPrice": 249,
+        "lineTotal": 747
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 1296,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0019",
+    "customerId": "C004",
+    "orderDate": "2025-12-11",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P004",
+        "productName": "Notebook Set",
+        "quantity": 1,
+        "unitPrice": 249,
+        "lineTotal": 249
+      },
+      {
+        "productId": "P013",
+        "productName": "Yoga Mat",
+        "quantity": 3,
+        "unitPrice": 899,
+        "lineTotal": 2697
+      },
+      {
+        "productId": "P011",
+        "productName": "Casual T-Shirt",
+        "quantity": 1,
+        "unitPrice": 699,
+        "lineTotal": 699
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 3645,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0020",
+    "customerId": "C009",
+    "orderDate": "2025-08-05",
+    "status": "CANCELLED",
+    "items": [
+      {
+        "productId": "P009",
+        "productName": "Cotton Bedsheet",
+        "quantity": 2,
+        "unitPrice": 1299,
+        "lineTotal": 2598
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 2598,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0021",
+    "customerId": "C005",
+    "orderDate": "2025-08-15",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P004",
+        "productName": "Notebook Set",
+        "quantity": 1,
+        "unitPrice": 249,
+        "lineTotal": 249
+      },
+      {
+        "productId": "P018",
+        "productName": "Sunscreen",
+        "quantity": 1,
+        "unitPrice": 499,
+        "lineTotal": 499
+      },
+      {
+        "productId": "P003",
+        "productName": "USB-C Hub",
+        "quantity": 1,
+        "unitPrice": 1499,
+        "lineTotal": 1499
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 2247,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0022",
+    "customerId": "C026",
+    "orderDate": "2025-01-31",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P013",
+        "productName": "Yoga Mat",
+        "quantity": 1,
+        "unitPrice": 899,
+        "lineTotal": 899
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 849,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0023",
+    "customerId": "C028",
+    "orderDate": "2025-12-23",
+    "status": "REFUNDED",
+    "items": [
+      {
+        "productId": "P018",
+        "productName": "Sunscreen",
+        "quantity": 3,
+        "unitPrice": 499,
+        "lineTotal": 1497
+      },
+      {
+        "productId": "P016",
+        "productName": "Face Wash",
+        "quantity": 1,
+        "unitPrice": 199,
+        "lineTotal": 199
+      },
+      {
+        "productId": "P007",
+        "productName": "Steel Bottle",
+        "quantity": 2,
+        "unitPrice": 599,
+        "lineTotal": 1198
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 2894,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0024",
+    "customerId": "C021",
+    "orderDate": "2025-01-30",
+    "status": "CANCELLED",
+    "items": [
+      {
+        "productId": "P019",
+        "productName": "Coffee Beans",
+        "quantity": 2,
+        "unitPrice": 449,
+        "lineTotal": 898
+      }
+    ],
+    "discount": 100,
+    "totalAmount": 798,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0025",
+    "customerId": "C034",
+    "orderDate": "2025-03-22",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P017",
+        "productName": "Shampoo",
+        "quantity": 1,
+        "unitPrice": 349,
+        "lineTotal": 349
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 349,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0026",
+    "customerId": "C026",
+    "orderDate": "2025-03-03",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P008",
+        "productName": "Ceramic Mug",
+        "quantity": 3,
+        "unitPrice": 349,
+        "lineTotal": 1047
+      },
+      {
+        "productId": "P020",
+        "productName": "Green Tea",
+        "quantity": 1,
+        "unitPrice": 299,
+        "lineTotal": 299
+      },
+      {
+        "productId": "P020",
+        "productName": "Green Tea",
+        "quantity": 1,
+        "unitPrice": 299,
+        "lineTotal": 299
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 1595,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0027",
+    "customerId": "C017",
+    "orderDate": "2025-04-15",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P011",
+        "productName": "Casual T-Shirt",
+        "quantity": 1,
+        "unitPrice": 699,
+        "lineTotal": 699
+      },
+      {
+        "productId": "P009",
+        "productName": "Cotton Bedsheet",
+        "quantity": 2,
+        "unitPrice": 1299,
+        "lineTotal": 2598
+      },
+      {
+        "productId": "P005",
+        "productName": "Gel Pen Pack",
+        "quantity": 3,
+        "unitPrice": 129,
+        "lineTotal": 387
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 3684,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0028",
+    "customerId": "C030",
+    "orderDate": "2025-11-15",
+    "status": "CANCELLED",
+    "items": [
+      {
+        "productId": "P004",
+        "productName": "Notebook Set",
+        "quantity": 1,
+        "unitPrice": 249,
+        "lineTotal": 249
+      },
+      {
+        "productId": "P018",
+        "productName": "Sunscreen",
+        "quantity": 1,
+        "unitPrice": 499,
+        "lineTotal": 499
+      },
+      {
+        "productId": "P017",
+        "productName": "Shampoo",
+        "quantity": 2,
+        "unitPrice": 349,
+        "lineTotal": 698
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 1446,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0029",
+    "customerId": "C005",
+    "orderDate": "2025-05-06",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P010",
+        "productName": "Running Shoes",
+        "quantity": 1,
+        "unitPrice": 2499,
+        "lineTotal": 2499
+      },
+      {
+        "productId": "P015",
+        "productName": "Resistance Bands",
+        "quantity": 3,
+        "unitPrice": 549,
+        "lineTotal": 1647
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 4146,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0030",
+    "customerId": "C036",
+    "orderDate": "2025-06-03",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P004",
+        "productName": "Notebook Set",
+        "quantity": 1,
+        "unitPrice": 249,
+        "lineTotal": 249
+      },
+      {
+        "productId": "P009",
+        "productName": "Cotton Bedsheet",
+        "quantity": 1,
+        "unitPrice": 1299,
+        "lineTotal": 1299
+      },
+      {
+        "productId": "P004",
+        "productName": "Notebook Set",
+        "quantity": 3,
+        "unitPrice": 249,
+        "lineTotal": 747
+      }
+    ],
+    "discount": 100,
+    "totalAmount": 2195,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0031",
+    "customerId": "C022",
+    "orderDate": "2025-04-15",
+    "status": "PENDING",
+    "items": [
+      {
+        "productId": "P009",
+        "productName": "Cotton Bedsheet",
+        "quantity": 3,
+        "unitPrice": 1299,
+        "lineTotal": 3897
+      },
+      {
+        "productId": "P016",
+        "productName": "Face Wash",
+        "quantity": 2,
+        "unitPrice": 199,
+        "lineTotal": 398
+      },
+      {
+        "productId": "P002",
+        "productName": "Bluetooth Speaker",
+        "quantity": 1,
+        "unitPrice": 1899,
+        "lineTotal": 1899
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 6144,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0032",
+    "customerId": "C022",
+    "orderDate": "2025-03-08",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P009",
+        "productName": "Cotton Bedsheet",
+        "quantity": 1,
+        "unitPrice": 1299,
+        "lineTotal": 1299
+      },
+      {
+        "productId": "P015",
+        "productName": "Resistance Bands",
+        "quantity": 3,
+        "unitPrice": 549,
+        "lineTotal": 1647
+      },
+      {
+        "productId": "P014",
+        "productName": "Skipping Rope",
+        "quantity": 3,
+        "unitPrice": 299,
+        "lineTotal": 897
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 3843,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0033",
+    "customerId": "C035",
+    "orderDate": "2025-01-19",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P019",
+        "productName": "Coffee Beans",
+        "quantity": 3,
+        "unitPrice": 449,
+        "lineTotal": 1347
+      },
+      {
+        "productId": "P005",
+        "productName": "Gel Pen Pack",
+        "quantity": 2,
+        "unitPrice": 129,
+        "lineTotal": 258
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 1605,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0034",
+    "customerId": "C023",
+    "orderDate": "2025-04-18",
+    "status": "PENDING",
+    "items": [
+      {
+        "productId": "P008",
+        "productName": "Ceramic Mug",
+        "quantity": 3,
+        "unitPrice": 349,
+        "lineTotal": 1047
+      },
+      {
+        "productId": "P004",
+        "productName": "Notebook Set",
+        "quantity": 2,
+        "unitPrice": 249,
+        "lineTotal": 498
+      },
+      {
+        "productId": "P018",
+        "productName": "Sunscreen",
+        "quantity": 2,
+        "unitPrice": 499,
+        "lineTotal": 998
+      }
+    ],
+    "discount": 100,
+    "totalAmount": 2443,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0035",
+    "customerId": "C012",
+    "orderDate": "2025-07-31",
+    "status": "PENDING",
+    "items": [
+      {
+        "productId": "P006",
+        "productName": "Desk Organizer",
+        "quantity": 3,
+        "unitPrice": 499,
+        "lineTotal": 1497
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 1497,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0036",
+    "customerId": "C018",
+    "orderDate": "2025-03-23",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P004",
+        "productName": "Notebook Set",
+        "quantity": 2,
+        "unitPrice": 249,
+        "lineTotal": 498
+      },
+      {
+        "productId": "P002",
+        "productName": "Bluetooth Speaker",
+        "quantity": 2,
+        "unitPrice": 1899,
+        "lineTotal": 3798
+      },
+      {
+        "productId": "P008",
+        "productName": "Ceramic Mug",
+        "quantity": 1,
+        "unitPrice": 349,
+        "lineTotal": 349
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 4595,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0037",
+    "customerId": "C002",
+    "orderDate": "2025-12-04",
+    "status": "CANCELLED",
+    "items": [
+      {
+        "productId": "P013",
+        "productName": "Yoga Mat",
+        "quantity": 2,
+        "unitPrice": 899,
+        "lineTotal": 1798
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 1798,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0038",
+    "customerId": "C018",
+    "orderDate": "2025-06-29",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P017",
+        "productName": "Shampoo",
+        "quantity": 2,
+        "unitPrice": 349,
+        "lineTotal": 698
+      },
+      {
+        "productId": "P018",
+        "productName": "Sunscreen",
+        "quantity": 2,
+        "unitPrice": 499,
+        "lineTotal": 998
+      },
+      {
+        "productId": "P001",
+        "productName": "Wireless Mouse",
+        "quantity": 1,
+        "unitPrice": 799,
+        "lineTotal": 799
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 2495,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0039",
+    "customerId": "C007",
+    "orderDate": "2025-11-02",
+    "status": "REFUNDED",
+    "items": [
+      {
+        "productId": "P012",
+        "productName": "Backpack",
+        "quantity": 3,
+        "unitPrice": 1599,
+        "lineTotal": 4797
+      },
+      {
+        "productId": "P011",
+        "productName": "Casual T-Shirt",
+        "quantity": 2,
+        "unitPrice": 699,
+        "lineTotal": 1398
+      }
+    ],
+    "discount": 100,
+    "totalAmount": 6095,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0040",
+    "customerId": "C037",
+    "orderDate": "2025-04-08",
+    "status": "CANCELLED",
+    "items": [
+      {
+        "productId": "P002",
+        "productName": "Bluetooth Speaker",
+        "quantity": 3,
+        "unitPrice": 1899,
+        "lineTotal": 5697
+      },
+      {
+        "productId": "P014",
+        "productName": "Skipping Rope",
+        "quantity": 1,
+        "unitPrice": 299,
+        "lineTotal": 299
+      }
+    ],
+    "discount": 100,
+    "totalAmount": 5896,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0041",
+    "customerId": "C035",
+    "orderDate": "2025-12-18",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P007",
+        "productName": "Steel Bottle",
+        "quantity": 2,
+        "unitPrice": 599,
+        "lineTotal": 1198
+      },
+      {
+        "productId": "P014",
+        "productName": "Skipping Rope",
+        "quantity": 1,
+        "unitPrice": 299,
+        "lineTotal": 299
+      },
+      {
+        "productId": "P011",
+        "productName": "Casual T-Shirt",
+        "quantity": 3,
+        "unitPrice": 699,
+        "lineTotal": 2097
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 3594,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0042",
+    "customerId": "C033",
+    "orderDate": "2025-06-08",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P014",
+        "productName": "Skipping Rope",
+        "quantity": 2,
+        "unitPrice": 299,
+        "lineTotal": 598
+      },
+      {
+        "productId": "P013",
+        "productName": "Yoga Mat",
+        "quantity": 3,
+        "unitPrice": 899,
+        "lineTotal": 2697
+      },
+      {
+        "productId": "P010",
+        "productName": "Running Shoes",
+        "quantity": 3,
+        "unitPrice": 2499,
+        "lineTotal": 7497
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 10792,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0043",
+    "customerId": "C012",
+    "orderDate": "2025-11-12",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P010",
+        "productName": "Running Shoes",
+        "quantity": 2,
+        "unitPrice": 2499,
+        "lineTotal": 4998
+      },
+      {
+        "productId": "P018",
+        "productName": "Sunscreen",
+        "quantity": 1,
+        "unitPrice": 499,
+        "lineTotal": 499
+      },
+      {
+        "productId": "P010",
+        "productName": "Running Shoes",
+        "quantity": 2,
+        "unitPrice": 2499,
+        "lineTotal": 4998
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 10495,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0044",
+    "customerId": "C030",
+    "orderDate": "2025-08-15",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P007",
+        "productName": "Steel Bottle",
+        "quantity": 3,
+        "unitPrice": 599,
+        "lineTotal": 1797
+      },
+      {
+        "productId": "P016",
+        "productName": "Face Wash",
+        "quantity": 3,
+        "unitPrice": 199,
+        "lineTotal": 597
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 2394,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0045",
+    "customerId": "C006",
+    "orderDate": "2025-05-01",
+    "status": "REFUNDED",
+    "items": [
+      {
+        "productId": "P010",
+        "productName": "Running Shoes",
+        "quantity": 1,
+        "unitPrice": 2499,
+        "lineTotal": 2499
+      },
+      {
+        "productId": "P007",
+        "productName": "Steel Bottle",
+        "quantity": 1,
+        "unitPrice": 599,
+        "lineTotal": 599
+      },
+      {
+        "productId": "P001",
+        "productName": "Wireless Mouse",
+        "quantity": 1,
+        "unitPrice": 799,
+        "lineTotal": 799
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 3897,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0046",
+    "customerId": "C030",
+    "orderDate": "2025-08-01",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P019",
+        "productName": "Coffee Beans",
+        "quantity": 1,
+        "unitPrice": 449,
+        "lineTotal": 449
+      },
+      {
+        "productId": "P013",
+        "productName": "Yoga Mat",
+        "quantity": 2,
+        "unitPrice": 899,
+        "lineTotal": 1798
+      },
+      {
+        "productId": "P013",
+        "productName": "Yoga Mat",
+        "quantity": 1,
+        "unitPrice": 899,
+        "lineTotal": 899
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 3146,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0047",
+    "customerId": "C028",
+    "orderDate": "2025-04-23",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P017",
+        "productName": "Shampoo",
+        "quantity": 2,
+        "unitPrice": 349,
+        "lineTotal": 698
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 698,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0048",
+    "customerId": "C009",
+    "orderDate": "2025-08-26",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P017",
+        "productName": "Shampoo",
+        "quantity": 3,
+        "unitPrice": 349,
+        "lineTotal": 1047
+      },
+      {
+        "productId": "P020",
+        "productName": "Green Tea",
+        "quantity": 2,
+        "unitPrice": 299,
+        "lineTotal": 598
+      },
+      {
+        "productId": "P015",
+        "productName": "Resistance Bands",
+        "quantity": 3,
+        "unitPrice": 549,
+        "lineTotal": 1647
+      }
+    ],
+    "discount": 100,
+    "totalAmount": 3192,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0049",
+    "customerId": "C011",
+    "orderDate": "2025-09-01",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P009",
+        "productName": "Cotton Bedsheet",
+        "quantity": 1,
+        "unitPrice": 1299,
+        "lineTotal": 1299
+      },
+      {
+        "productId": "P009",
+        "productName": "Cotton Bedsheet",
+        "quantity": 3,
+        "unitPrice": 1299,
+        "lineTotal": 3897
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 5146,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0050",
+    "customerId": "C005",
+    "orderDate": "2025-05-27",
+    "status": "CANCELLED",
+    "items": [
+      {
+        "productId": "P009",
+        "productName": "Cotton Bedsheet",
+        "quantity": 2,
+        "unitPrice": 1299,
+        "lineTotal": 2598
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 2598,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0051",
+    "customerId": "C006",
+    "orderDate": "2025-03-12",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P008",
+        "productName": "Ceramic Mug",
+        "quantity": 2,
+        "unitPrice": 349,
+        "lineTotal": 698
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 698,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0052",
+    "customerId": "C027",
+    "orderDate": "2025-06-19",
+    "status": "REFUNDED",
+    "items": [
+      {
+        "productId": "P015",
+        "productName": "Resistance Bands",
+        "quantity": 2,
+        "unitPrice": 549,
+        "lineTotal": 1098
+      },
+      {
+        "productId": "P002",
+        "productName": "Bluetooth Speaker",
+        "quantity": 1,
+        "unitPrice": 1899,
+        "lineTotal": 1899
+      },
+      {
+        "productId": "P014",
+        "productName": "Skipping Rope",
+        "quantity": 2,
+        "unitPrice": 299,
+        "lineTotal": 598
+      }
+    ],
+    "discount": 100,
+    "totalAmount": 3495,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0053",
+    "customerId": "C031",
+    "orderDate": "2025-01-04",
+    "status": "PENDING",
+    "items": [
+      {
+        "productId": "P010",
+        "productName": "Running Shoes",
+        "quantity": 2,
+        "unitPrice": 2499,
+        "lineTotal": 4998
+      },
+      {
+        "productId": "P014",
+        "productName": "Skipping Rope",
+        "quantity": 3,
+        "unitPrice": 299,
+        "lineTotal": 897
+      }
+    ],
+    "discount": 100,
+    "totalAmount": 5795,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0054",
+    "customerId": "C015",
+    "orderDate": "2025-05-20",
+    "status": "PENDING",
+    "items": [
+      {
+        "productId": "P016",
+        "productName": "Face Wash",
+        "quantity": 1,
+        "unitPrice": 199,
+        "lineTotal": 199
+      },
+      {
+        "productId": "P013",
+        "productName": "Yoga Mat",
+        "quantity": 2,
+        "unitPrice": 899,
+        "lineTotal": 1798
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 1947,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0055",
+    "customerId": "C040",
+    "orderDate": "2025-10-01",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P013",
+        "productName": "Yoga Mat",
+        "quantity": 3,
+        "unitPrice": 899,
+        "lineTotal": 2697
+      }
+    ],
+    "discount": 100,
+    "totalAmount": 2597,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0056",
+    "customerId": "C009",
+    "orderDate": "2025-08-25",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P002",
+        "productName": "Bluetooth Speaker",
+        "quantity": 2,
+        "unitPrice": 1899,
+        "lineTotal": 3798
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 3748,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0057",
+    "customerId": "C022",
+    "orderDate": "2025-07-14",
+    "status": "PENDING",
+    "items": [
+      {
+        "productId": "P014",
+        "productName": "Skipping Rope",
+        "quantity": 2,
+        "unitPrice": 299,
+        "lineTotal": 598
+      },
+      {
+        "productId": "P003",
+        "productName": "USB-C Hub",
+        "quantity": 2,
+        "unitPrice": 1499,
+        "lineTotal": 2998
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 3596,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0058",
+    "customerId": "C015",
+    "orderDate": "2025-11-29",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P002",
+        "productName": "Bluetooth Speaker",
+        "quantity": 1,
+        "unitPrice": 1899,
+        "lineTotal": 1899
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 1899,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0059",
+    "customerId": "C016",
+    "orderDate": "2025-03-06",
+    "status": "PENDING",
+    "items": [
+      {
+        "productId": "P004",
+        "productName": "Notebook Set",
+        "quantity": 3,
+        "unitPrice": 249,
+        "lineTotal": 747
+      },
+      {
+        "productId": "P007",
+        "productName": "Steel Bottle",
+        "quantity": 2,
+        "unitPrice": 599,
+        "lineTotal": 1198
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 1945,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0060",
+    "customerId": "C011",
+    "orderDate": "2025-06-09",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P019",
+        "productName": "Coffee Beans",
+        "quantity": 1,
+        "unitPrice": 449,
+        "lineTotal": 449
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 449,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0061",
+    "customerId": "C013",
+    "orderDate": "2025-02-08",
+    "status": "PENDING",
+    "items": [
+      {
+        "productId": "P008",
+        "productName": "Ceramic Mug",
+        "quantity": 1,
+        "unitPrice": 349,
+        "lineTotal": 349
+      },
+      {
+        "productId": "P010",
+        "productName": "Running Shoes",
+        "quantity": 3,
+        "unitPrice": 2499,
+        "lineTotal": 7497
+      },
+      {
+        "productId": "P020",
+        "productName": "Green Tea",
+        "quantity": 1,
+        "unitPrice": 299,
+        "lineTotal": 299
+      }
+    ],
+    "discount": 100,
+    "totalAmount": 8045,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0062",
+    "customerId": "C024",
+    "orderDate": "2025-02-05",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P011",
+        "productName": "Casual T-Shirt",
+        "quantity": 1,
+        "unitPrice": 699,
+        "lineTotal": 699
+      },
+      {
+        "productId": "P014",
+        "productName": "Skipping Rope",
+        "quantity": 2,
+        "unitPrice": 299,
+        "lineTotal": 598
+      },
+      {
+        "productId": "P004",
+        "productName": "Notebook Set",
+        "quantity": 2,
+        "unitPrice": 249,
+        "lineTotal": 498
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 1795,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0063",
+    "customerId": "C028",
+    "orderDate": "2025-04-01",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P017",
+        "productName": "Shampoo",
+        "quantity": 3,
+        "unitPrice": 349,
+        "lineTotal": 1047
+      },
+      {
+        "productId": "P009",
+        "productName": "Cotton Bedsheet",
+        "quantity": 3,
+        "unitPrice": 1299,
+        "lineTotal": 3897
+      },
+      {
+        "productId": "P018",
+        "productName": "Sunscreen",
+        "quantity": 2,
+        "unitPrice": 499,
+        "lineTotal": 998
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 5892,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0064",
+    "customerId": "C021",
+    "orderDate": "2025-05-06",
+    "status": "PENDING",
+    "items": [
+      {
+        "productId": "P009",
+        "productName": "Cotton Bedsheet",
+        "quantity": 2,
+        "unitPrice": 1299,
+        "lineTotal": 2598
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 2598,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0065",
+    "customerId": "C022",
+    "orderDate": "2025-01-15",
+    "status": "PENDING",
+    "items": [
+      {
+        "productId": "P011",
+        "productName": "Casual T-Shirt",
+        "quantity": 1,
+        "unitPrice": 699,
+        "lineTotal": 699
+      },
+      {
+        "productId": "P016",
+        "productName": "Face Wash",
+        "quantity": 1,
+        "unitPrice": 199,
+        "lineTotal": 199
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 898,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0066",
+    "customerId": "C039",
+    "orderDate": "2025-12-26",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P018",
+        "productName": "Sunscreen",
+        "quantity": 1,
+        "unitPrice": 499,
+        "lineTotal": 499
+      },
+      {
+        "productId": "P017",
+        "productName": "Shampoo",
+        "quantity": 1,
+        "unitPrice": 349,
+        "lineTotal": 349
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 848,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0067",
+    "customerId": "C036",
+    "orderDate": "2025-05-04",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P016",
+        "productName": "Face Wash",
+        "quantity": 3,
+        "unitPrice": 199,
+        "lineTotal": 597
+      },
+      {
+        "productId": "P016",
+        "productName": "Face Wash",
+        "quantity": 2,
+        "unitPrice": 199,
+        "lineTotal": 398
+      },
+      {
+        "productId": "P001",
+        "productName": "Wireless Mouse",
+        "quantity": 1,
+        "unitPrice": 799,
+        "lineTotal": 799
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 1794,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0068",
+    "customerId": "C020",
+    "orderDate": "2025-12-06",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P012",
+        "productName": "Backpack",
+        "quantity": 2,
+        "unitPrice": 1599,
+        "lineTotal": 3198
+      },
+      {
+        "productId": "P018",
+        "productName": "Sunscreen",
+        "quantity": 3,
+        "unitPrice": 499,
+        "lineTotal": 1497
+      },
+      {
+        "productId": "P012",
+        "productName": "Backpack",
+        "quantity": 2,
+        "unitPrice": 1599,
+        "lineTotal": 3198
+      }
+    ],
+    "discount": 100,
+    "totalAmount": 7793,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0069",
+    "customerId": "C018",
+    "orderDate": "2025-06-06",
+    "status": "PENDING",
+    "items": [
+      {
+        "productId": "P008",
+        "productName": "Ceramic Mug",
+        "quantity": 1,
+        "unitPrice": 349,
+        "lineTotal": 349
+      },
+      {
+        "productId": "P007",
+        "productName": "Steel Bottle",
+        "quantity": 2,
+        "unitPrice": 599,
+        "lineTotal": 1198
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 1547,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0070",
+    "customerId": "C013",
+    "orderDate": "2025-04-21",
+    "status": "PENDING",
+    "items": [
+      {
+        "productId": "P016",
+        "productName": "Face Wash",
+        "quantity": 2,
+        "unitPrice": 199,
+        "lineTotal": 398
+      },
+      {
+        "productId": "P019",
+        "productName": "Coffee Beans",
+        "quantity": 3,
+        "unitPrice": 449,
+        "lineTotal": 1347
+      },
+      {
+        "productId": "P020",
+        "productName": "Green Tea",
+        "quantity": 2,
+        "unitPrice": 299,
+        "lineTotal": 598
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 2343,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0071",
+    "customerId": "C024",
+    "orderDate": "2025-04-02",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P001",
+        "productName": "Wireless Mouse",
+        "quantity": 3,
+        "unitPrice": 799,
+        "lineTotal": 2397
+      },
+      {
+        "productId": "P018",
+        "productName": "Sunscreen",
+        "quantity": 1,
+        "unitPrice": 499,
+        "lineTotal": 499
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 2896,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0072",
+    "customerId": "C009",
+    "orderDate": "2025-11-23",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P004",
+        "productName": "Notebook Set",
+        "quantity": 1,
+        "unitPrice": 249,
+        "lineTotal": 249
+      },
+      {
+        "productId": "P019",
+        "productName": "Coffee Beans",
+        "quantity": 2,
+        "unitPrice": 449,
+        "lineTotal": 898
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 1097,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0073",
+    "customerId": "C004",
+    "orderDate": "2025-05-10",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P004",
+        "productName": "Notebook Set",
+        "quantity": 1,
+        "unitPrice": 249,
+        "lineTotal": 249
+      },
+      {
+        "productId": "P013",
+        "productName": "Yoga Mat",
+        "quantity": 2,
+        "unitPrice": 899,
+        "lineTotal": 1798
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 2047,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0074",
+    "customerId": "C010",
+    "orderDate": "2025-03-18",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P010",
+        "productName": "Running Shoes",
+        "quantity": 1,
+        "unitPrice": 2499,
+        "lineTotal": 2499
+      },
+      {
+        "productId": "P008",
+        "productName": "Ceramic Mug",
+        "quantity": 1,
+        "unitPrice": 349,
+        "lineTotal": 349
+      },
+      {
+        "productId": "P018",
+        "productName": "Sunscreen",
+        "quantity": 2,
+        "unitPrice": 499,
+        "lineTotal": 998
+      }
+    ],
+    "discount": 100,
+    "totalAmount": 3746,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0075",
+    "customerId": "C034",
+    "orderDate": "2025-07-14",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P015",
+        "productName": "Resistance Bands",
+        "quantity": 2,
+        "unitPrice": 549,
+        "lineTotal": 1098
+      },
+      {
+        "productId": "P019",
+        "productName": "Coffee Beans",
+        "quantity": 2,
+        "unitPrice": 449,
+        "lineTotal": 898
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 1996,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0076",
+    "customerId": "C014",
+    "orderDate": "2025-11-17",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P009",
+        "productName": "Cotton Bedsheet",
+        "quantity": 3,
+        "unitPrice": 1299,
+        "lineTotal": 3897
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 3897,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0077",
+    "customerId": "C011",
+    "orderDate": "2025-01-02",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P015",
+        "productName": "Resistance Bands",
+        "quantity": 3,
+        "unitPrice": 549,
+        "lineTotal": 1647
+      },
+      {
+        "productId": "P020",
+        "productName": "Green Tea",
+        "quantity": 2,
+        "unitPrice": 299,
+        "lineTotal": 598
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 2245,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0078",
+    "customerId": "C030",
+    "orderDate": "2025-02-06",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P008",
+        "productName": "Ceramic Mug",
+        "quantity": 2,
+        "unitPrice": 349,
+        "lineTotal": 698
+      },
+      {
+        "productId": "P019",
+        "productName": "Coffee Beans",
+        "quantity": 3,
+        "unitPrice": 449,
+        "lineTotal": 1347
+      },
+      {
+        "productId": "P007",
+        "productName": "Steel Bottle",
+        "quantity": 2,
+        "unitPrice": 599,
+        "lineTotal": 1198
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 3243,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0079",
+    "customerId": "C018",
+    "orderDate": "2025-03-14",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P002",
+        "productName": "Bluetooth Speaker",
+        "quantity": 1,
+        "unitPrice": 1899,
+        "lineTotal": 1899
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 1899,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0080",
+    "customerId": "C029",
+    "orderDate": "2025-03-05",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P010",
+        "productName": "Running Shoes",
+        "quantity": 3,
+        "unitPrice": 2499,
+        "lineTotal": 7497
+      },
+      {
+        "productId": "P013",
+        "productName": "Yoga Mat",
+        "quantity": 2,
+        "unitPrice": 899,
+        "lineTotal": 1798
+      }
+    ],
+    "discount": 100,
+    "totalAmount": 9195,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0081",
+    "customerId": "C039",
+    "orderDate": "2025-01-21",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P011",
+        "productName": "Casual T-Shirt",
+        "quantity": 3,
+        "unitPrice": 699,
+        "lineTotal": 2097
+      },
+      {
+        "productId": "P009",
+        "productName": "Cotton Bedsheet",
+        "quantity": 1,
+        "unitPrice": 1299,
+        "lineTotal": 1299
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 3396,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0082",
+    "customerId": "C018",
+    "orderDate": "2025-10-23",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P006",
+        "productName": "Desk Organizer",
+        "quantity": 2,
+        "unitPrice": 499,
+        "lineTotal": 998
+      }
+    ],
+    "discount": 100,
+    "totalAmount": 898,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0083",
+    "customerId": "C038",
+    "orderDate": "2025-08-12",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P016",
+        "productName": "Face Wash",
+        "quantity": 1,
+        "unitPrice": 199,
+        "lineTotal": 199
+      },
+      {
+        "productId": "P016",
+        "productName": "Face Wash",
+        "quantity": 2,
+        "unitPrice": 199,
+        "lineTotal": 398
+      },
+      {
+        "productId": "P014",
+        "productName": "Skipping Rope",
+        "quantity": 2,
+        "unitPrice": 299,
+        "lineTotal": 598
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 1195,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0084",
+    "customerId": "C027",
+    "orderDate": "2025-12-22",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P010",
+        "productName": "Running Shoes",
+        "quantity": 3,
+        "unitPrice": 2499,
+        "lineTotal": 7497
+      },
+      {
+        "productId": "P013",
+        "productName": "Yoga Mat",
+        "quantity": 3,
+        "unitPrice": 899,
+        "lineTotal": 2697
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 10194,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0085",
+    "customerId": "C021",
+    "orderDate": "2025-03-01",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P017",
+        "productName": "Shampoo",
+        "quantity": 1,
+        "unitPrice": 349,
+        "lineTotal": 349
+      },
+      {
+        "productId": "P018",
+        "productName": "Sunscreen",
+        "quantity": 2,
+        "unitPrice": 499,
+        "lineTotal": 998
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 1297,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0086",
+    "customerId": "C040",
+    "orderDate": "2025-09-13",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P015",
+        "productName": "Resistance Bands",
+        "quantity": 1,
+        "unitPrice": 549,
+        "lineTotal": 549
+      },
+      {
+        "productId": "P007",
+        "productName": "Steel Bottle",
+        "quantity": 2,
+        "unitPrice": 599,
+        "lineTotal": 1198
+      },
+      {
+        "productId": "P018",
+        "productName": "Sunscreen",
+        "quantity": 1,
+        "unitPrice": 499,
+        "lineTotal": 499
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 2246,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0087",
+    "customerId": "C008",
+    "orderDate": "2025-01-15",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P020",
+        "productName": "Green Tea",
+        "quantity": 1,
+        "unitPrice": 299,
+        "lineTotal": 299
+      },
+      {
+        "productId": "P006",
+        "productName": "Desk Organizer",
+        "quantity": 2,
+        "unitPrice": 499,
+        "lineTotal": 998
+      },
+      {
+        "productId": "P018",
+        "productName": "Sunscreen",
+        "quantity": 1,
+        "unitPrice": 499,
+        "lineTotal": 499
+      }
+    ],
+    "discount": 100,
+    "totalAmount": 1696,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0088",
+    "customerId": "C030",
+    "orderDate": "2025-03-02",
+    "status": "REFUNDED",
+    "items": [
+      {
+        "productId": "P005",
+        "productName": "Gel Pen Pack",
+        "quantity": 2,
+        "unitPrice": 129,
+        "lineTotal": 258
+      },
+      {
+        "productId": "P010",
+        "productName": "Running Shoes",
+        "quantity": 3,
+        "unitPrice": 2499,
+        "lineTotal": 7497
+      },
+      {
+        "productId": "P009",
+        "productName": "Cotton Bedsheet",
+        "quantity": 2,
+        "unitPrice": 1299,
+        "lineTotal": 2598
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 10303,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0089",
+    "customerId": "C036",
+    "orderDate": "2025-03-16",
+    "status": "CANCELLED",
+    "items": [
+      {
+        "productId": "P007",
+        "productName": "Steel Bottle",
+        "quantity": 3,
+        "unitPrice": 599,
+        "lineTotal": 1797
+      },
+      {
+        "productId": "P017",
+        "productName": "Shampoo",
+        "quantity": 3,
+        "unitPrice": 349,
+        "lineTotal": 1047
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 2844,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0090",
+    "customerId": "C018",
+    "orderDate": "2025-08-01",
+    "status": "PENDING",
+    "items": [
+      {
+        "productId": "P017",
+        "productName": "Shampoo",
+        "quantity": 2,
+        "unitPrice": 349,
+        "lineTotal": 698
+      },
+      {
+        "productId": "P001",
+        "productName": "Wireless Mouse",
+        "quantity": 2,
+        "unitPrice": 799,
+        "lineTotal": 1598
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 2296,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0091",
+    "customerId": "C010",
+    "orderDate": "2025-08-17",
+    "status": "CANCELLED",
+    "items": [
+      {
+        "productId": "P016",
+        "productName": "Face Wash",
+        "quantity": 2,
+        "unitPrice": 199,
+        "lineTotal": 398
+      },
+      {
+        "productId": "P011",
+        "productName": "Casual T-Shirt",
+        "quantity": 3,
+        "unitPrice": 699,
+        "lineTotal": 2097
+      },
+      {
+        "productId": "P018",
+        "productName": "Sunscreen",
+        "quantity": 2,
+        "unitPrice": 499,
+        "lineTotal": 998
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 3443,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0092",
+    "customerId": "C013",
+    "orderDate": "2025-12-24",
+    "status": "CANCELLED",
+    "items": [
+      {
+        "productId": "P019",
+        "productName": "Coffee Beans",
+        "quantity": 2,
+        "unitPrice": 449,
+        "lineTotal": 898
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 898,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0093",
+    "customerId": "C027",
+    "orderDate": "2025-01-23",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P016",
+        "productName": "Face Wash",
+        "quantity": 3,
+        "unitPrice": 199,
+        "lineTotal": 597
+      },
+      {
+        "productId": "P013",
+        "productName": "Yoga Mat",
+        "quantity": 2,
+        "unitPrice": 899,
+        "lineTotal": 1798
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 2395,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0094",
+    "customerId": "C033",
+    "orderDate": "2025-10-30",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P004",
+        "productName": "Notebook Set",
+        "quantity": 2,
+        "unitPrice": 249,
+        "lineTotal": 498
+      },
+      {
+        "productId": "P004",
+        "productName": "Notebook Set",
+        "quantity": 3,
+        "unitPrice": 249,
+        "lineTotal": 747
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 1195,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0095",
+    "customerId": "C010",
+    "orderDate": "2025-02-08",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P009",
+        "productName": "Cotton Bedsheet",
+        "quantity": 2,
+        "unitPrice": 1299,
+        "lineTotal": 2598
+      },
+      {
+        "productId": "P020",
+        "productName": "Green Tea",
+        "quantity": 3,
+        "unitPrice": 299,
+        "lineTotal": 897
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 3445,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0096",
+    "customerId": "C021",
+    "orderDate": "2025-11-17",
+    "status": "REFUNDED",
+    "items": [
+      {
+        "productId": "P016",
+        "productName": "Face Wash",
+        "quantity": 3,
+        "unitPrice": 199,
+        "lineTotal": 597
+      },
+      {
+        "productId": "P002",
+        "productName": "Bluetooth Speaker",
+        "quantity": 3,
+        "unitPrice": 1899,
+        "lineTotal": 5697
+      },
+      {
+        "productId": "P003",
+        "productName": "USB-C Hub",
+        "quantity": 1,
+        "unitPrice": 1499,
+        "lineTotal": 1499
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 7793,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0097",
+    "customerId": "C028",
+    "orderDate": "2025-02-20",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P004",
+        "productName": "Notebook Set",
+        "quantity": 2,
+        "unitPrice": 249,
+        "lineTotal": 498
+      },
+      {
+        "productId": "P006",
+        "productName": "Desk Organizer",
+        "quantity": 3,
+        "unitPrice": 499,
+        "lineTotal": 1497
+      },
+      {
+        "productId": "P010",
+        "productName": "Running Shoes",
+        "quantity": 1,
+        "unitPrice": 2499,
+        "lineTotal": 2499
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 4494,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0098",
+    "customerId": "C023",
+    "orderDate": "2025-07-11",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P005",
+        "productName": "Gel Pen Pack",
+        "quantity": 1,
+        "unitPrice": 129,
+        "lineTotal": 129
+      },
+      {
+        "productId": "P017",
+        "productName": "Shampoo",
+        "quantity": 2,
+        "unitPrice": 349,
+        "lineTotal": 698
+      }
+    ],
+    "discount": 100,
+    "totalAmount": 727,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0099",
+    "customerId": "C012",
+    "orderDate": "2025-02-10",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P013",
+        "productName": "Yoga Mat",
+        "quantity": 3,
+        "unitPrice": 899,
+        "lineTotal": 2697
+      },
+      {
+        "productId": "P008",
+        "productName": "Ceramic Mug",
+        "quantity": 2,
+        "unitPrice": 349,
+        "lineTotal": 698
+      },
+      {
+        "productId": "P019",
+        "productName": "Coffee Beans",
+        "quantity": 1,
+        "unitPrice": 449,
+        "lineTotal": 449
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 3844,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0100",
+    "customerId": "C017",
+    "orderDate": "2025-12-08",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P015",
+        "productName": "Resistance Bands",
+        "quantity": 2,
+        "unitPrice": 549,
+        "lineTotal": 1098
+      }
+    ],
+    "discount": 100,
+    "totalAmount": 998,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0101",
+    "customerId": "C038",
+    "orderDate": "2025-06-03",
+    "status": "CANCELLED",
+    "items": [
+      {
+        "productId": "P014",
+        "productName": "Skipping Rope",
+        "quantity": 3,
+        "unitPrice": 299,
+        "lineTotal": 897
+      },
+      {
+        "productId": "P009",
+        "productName": "Cotton Bedsheet",
+        "quantity": 2,
+        "unitPrice": 1299,
+        "lineTotal": 2598
+      },
+      {
+        "productId": "P010",
+        "productName": "Running Shoes",
+        "quantity": 1,
+        "unitPrice": 2499,
+        "lineTotal": 2499
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 5944,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0102",
+    "customerId": "C007",
+    "orderDate": "2025-05-02",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P019",
+        "productName": "Coffee Beans",
+        "quantity": 2,
+        "unitPrice": 449,
+        "lineTotal": 898
+      },
+      {
+        "productId": "P019",
+        "productName": "Coffee Beans",
+        "quantity": 2,
+        "unitPrice": 449,
+        "lineTotal": 898
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 1796,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0103",
+    "customerId": "C018",
+    "orderDate": "2025-01-05",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P002",
+        "productName": "Bluetooth Speaker",
+        "quantity": 3,
+        "unitPrice": 1899,
+        "lineTotal": 5697
+      },
+      {
+        "productId": "P016",
+        "productName": "Face Wash",
+        "quantity": 2,
+        "unitPrice": 199,
+        "lineTotal": 398
+      },
+      {
+        "productId": "P008",
+        "productName": "Ceramic Mug",
+        "quantity": 3,
+        "unitPrice": 349,
+        "lineTotal": 1047
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 7142,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0104",
+    "customerId": "C009",
+    "orderDate": "2025-11-18",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P002",
+        "productName": "Bluetooth Speaker",
+        "quantity": 2,
+        "unitPrice": 1899,
+        "lineTotal": 3798
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 3748,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0105",
+    "customerId": "C006",
+    "orderDate": "2025-06-01",
+    "status": "CANCELLED",
+    "items": [
+      {
+        "productId": "P014",
+        "productName": "Skipping Rope",
+        "quantity": 1,
+        "unitPrice": 299,
+        "lineTotal": 299
+      },
+      {
+        "productId": "P007",
+        "productName": "Steel Bottle",
+        "quantity": 1,
+        "unitPrice": 599,
+        "lineTotal": 599
+      }
+    ],
+    "discount": 100,
+    "totalAmount": 798,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0106",
+    "customerId": "C024",
+    "orderDate": "2025-09-29",
+    "status": "PENDING",
+    "items": [
+      {
+        "productId": "P009",
+        "productName": "Cotton Bedsheet",
+        "quantity": 1,
+        "unitPrice": 1299,
+        "lineTotal": 1299
+      },
+      {
+        "productId": "P009",
+        "productName": "Cotton Bedsheet",
+        "quantity": 2,
+        "unitPrice": 1299,
+        "lineTotal": 2598
+      },
+      {
+        "productId": "P010",
+        "productName": "Running Shoes",
+        "quantity": 3,
+        "unitPrice": 2499,
+        "lineTotal": 7497
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 11394,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0107",
+    "customerId": "C010",
+    "orderDate": "2025-04-26",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P013",
+        "productName": "Yoga Mat",
+        "quantity": 3,
+        "unitPrice": 899,
+        "lineTotal": 2697
+      },
+      {
+        "productId": "P012",
+        "productName": "Backpack",
+        "quantity": 1,
+        "unitPrice": 1599,
+        "lineTotal": 1599
+      },
+      {
+        "productId": "P013",
+        "productName": "Yoga Mat",
+        "quantity": 1,
+        "unitPrice": 899,
+        "lineTotal": 899
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 5195,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0108",
+    "customerId": "C017",
+    "orderDate": "2025-10-27",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P012",
+        "productName": "Backpack",
+        "quantity": 1,
+        "unitPrice": 1599,
+        "lineTotal": 1599
+      },
+      {
+        "productId": "P008",
+        "productName": "Ceramic Mug",
+        "quantity": 2,
+        "unitPrice": 349,
+        "lineTotal": 698
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 2297,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0109",
+    "customerId": "C040",
+    "orderDate": "2025-04-24",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P003",
+        "productName": "USB-C Hub",
+        "quantity": 3,
+        "unitPrice": 1499,
+        "lineTotal": 4497
+      },
+      {
+        "productId": "P015",
+        "productName": "Resistance Bands",
+        "quantity": 3,
+        "unitPrice": 549,
+        "lineTotal": 1647
+      },
+      {
+        "productId": "P010",
+        "productName": "Running Shoes",
+        "quantity": 3,
+        "unitPrice": 2499,
+        "lineTotal": 7497
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 13591,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0110",
+    "customerId": "C020",
+    "orderDate": "2025-09-10",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P004",
+        "productName": "Notebook Set",
+        "quantity": 1,
+        "unitPrice": 249,
+        "lineTotal": 249
+      }
+    ],
+    "discount": 100,
+    "totalAmount": 149,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0111",
+    "customerId": "C035",
+    "orderDate": "2025-08-03",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P005",
+        "productName": "Gel Pen Pack",
+        "quantity": 2,
+        "unitPrice": 129,
+        "lineTotal": 258
+      },
+      {
+        "productId": "P004",
+        "productName": "Notebook Set",
+        "quantity": 2,
+        "unitPrice": 249,
+        "lineTotal": 498
+      },
+      {
+        "productId": "P020",
+        "productName": "Green Tea",
+        "quantity": 2,
+        "unitPrice": 299,
+        "lineTotal": 598
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 1354,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0112",
+    "customerId": "C029",
+    "orderDate": "2025-08-16",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P012",
+        "productName": "Backpack",
+        "quantity": 1,
+        "unitPrice": 1599,
+        "lineTotal": 1599
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 1599,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0113",
+    "customerId": "C004",
+    "orderDate": "2025-07-23",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P007",
+        "productName": "Steel Bottle",
+        "quantity": 1,
+        "unitPrice": 599,
+        "lineTotal": 599
+      },
+      {
+        "productId": "P015",
+        "productName": "Resistance Bands",
+        "quantity": 1,
+        "unitPrice": 549,
+        "lineTotal": 549
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 1148,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0114",
+    "customerId": "C004",
+    "orderDate": "2025-06-20",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P005",
+        "productName": "Gel Pen Pack",
+        "quantity": 3,
+        "unitPrice": 129,
+        "lineTotal": 387
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 387,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0115",
+    "customerId": "C038",
+    "orderDate": "2025-04-21",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P011",
+        "productName": "Casual T-Shirt",
+        "quantity": 1,
+        "unitPrice": 699,
+        "lineTotal": 699
+      }
+    ],
+    "discount": 100,
+    "totalAmount": 599,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0116",
+    "customerId": "C035",
+    "orderDate": "2025-05-09",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P004",
+        "productName": "Notebook Set",
+        "quantity": 3,
+        "unitPrice": 249,
+        "lineTotal": 747
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 747,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0117",
+    "customerId": "C038",
+    "orderDate": "2025-06-15",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P006",
+        "productName": "Desk Organizer",
+        "quantity": 2,
+        "unitPrice": 499,
+        "lineTotal": 998
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 998,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0118",
+    "customerId": "C005",
+    "orderDate": "2025-09-01",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P012",
+        "productName": "Backpack",
+        "quantity": 3,
+        "unitPrice": 1599,
+        "lineTotal": 4797
+      },
+      {
+        "productId": "P019",
+        "productName": "Coffee Beans",
+        "quantity": 1,
+        "unitPrice": 449,
+        "lineTotal": 449
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 5196,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0119",
+    "customerId": "C034",
+    "orderDate": "2025-06-04",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P001",
+        "productName": "Wireless Mouse",
+        "quantity": 1,
+        "unitPrice": 799,
+        "lineTotal": 799
+      },
+      {
+        "productId": "P016",
+        "productName": "Face Wash",
+        "quantity": 2,
+        "unitPrice": 199,
+        "lineTotal": 398
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 1147,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0120",
+    "customerId": "C005",
+    "orderDate": "2025-02-11",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P020",
+        "productName": "Green Tea",
+        "quantity": 1,
+        "unitPrice": 299,
+        "lineTotal": 299
+      },
+      {
+        "productId": "P003",
+        "productName": "USB-C Hub",
+        "quantity": 1,
+        "unitPrice": 1499,
+        "lineTotal": 1499
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 1798,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0121",
+    "customerId": "C025",
+    "orderDate": "2025-11-02",
+    "status": "CANCELLED",
+    "items": [
+      {
+        "productId": "P010",
+        "productName": "Running Shoes",
+        "quantity": 2,
+        "unitPrice": 2499,
+        "lineTotal": 4998
+      },
+      {
+        "productId": "P017",
+        "productName": "Shampoo",
+        "quantity": 3,
+        "unitPrice": 349,
+        "lineTotal": 1047
+      },
+      {
+        "productId": "P014",
+        "productName": "Skipping Rope",
+        "quantity": 1,
+        "unitPrice": 299,
+        "lineTotal": 299
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 6344,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0122",
+    "customerId": "C036",
+    "orderDate": "2025-04-21",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P015",
+        "productName": "Resistance Bands",
+        "quantity": 1,
+        "unitPrice": 549,
+        "lineTotal": 549
+      },
+      {
+        "productId": "P014",
+        "productName": "Skipping Rope",
+        "quantity": 2,
+        "unitPrice": 299,
+        "lineTotal": 598
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 1097,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0123",
+    "customerId": "C021",
+    "orderDate": "2025-08-07",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P009",
+        "productName": "Cotton Bedsheet",
+        "quantity": 2,
+        "unitPrice": 1299,
+        "lineTotal": 2598
+      },
+      {
+        "productId": "P005",
+        "productName": "Gel Pen Pack",
+        "quantity": 3,
+        "unitPrice": 129,
+        "lineTotal": 387
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 2935,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0124",
+    "customerId": "C028",
+    "orderDate": "2025-02-19",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P012",
+        "productName": "Backpack",
+        "quantity": 1,
+        "unitPrice": 1599,
+        "lineTotal": 1599
+      },
+      {
+        "productId": "P018",
+        "productName": "Sunscreen",
+        "quantity": 1,
+        "unitPrice": 499,
+        "lineTotal": 499
+      },
+      {
+        "productId": "P019",
+        "productName": "Coffee Beans",
+        "quantity": 3,
+        "unitPrice": 449,
+        "lineTotal": 1347
+      }
+    ],
+    "discount": 100,
+    "totalAmount": 3345,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0125",
+    "customerId": "C023",
+    "orderDate": "2025-12-07",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P002",
+        "productName": "Bluetooth Speaker",
+        "quantity": 2,
+        "unitPrice": 1899,
+        "lineTotal": 3798
+      },
+      {
+        "productId": "P020",
+        "productName": "Green Tea",
+        "quantity": 2,
+        "unitPrice": 299,
+        "lineTotal": 598
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 4396,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0126",
+    "customerId": "C010",
+    "orderDate": "2025-12-03",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P008",
+        "productName": "Ceramic Mug",
+        "quantity": 1,
+        "unitPrice": 349,
+        "lineTotal": 349
+      },
+      {
+        "productId": "P012",
+        "productName": "Backpack",
+        "quantity": 3,
+        "unitPrice": 1599,
+        "lineTotal": 4797
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 5146,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0127",
+    "customerId": "C028",
+    "orderDate": "2025-10-15",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P020",
+        "productName": "Green Tea",
+        "quantity": 3,
+        "unitPrice": 299,
+        "lineTotal": 897
+      },
+      {
+        "productId": "P018",
+        "productName": "Sunscreen",
+        "quantity": 1,
+        "unitPrice": 499,
+        "lineTotal": 499
+      },
+      {
+        "productId": "P020",
+        "productName": "Green Tea",
+        "quantity": 3,
+        "unitPrice": 299,
+        "lineTotal": 897
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 2293,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0128",
+    "customerId": "C022",
+    "orderDate": "2025-06-29",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P006",
+        "productName": "Desk Organizer",
+        "quantity": 1,
+        "unitPrice": 499,
+        "lineTotal": 499
+      }
+    ],
+    "discount": 100,
+    "totalAmount": 399,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0129",
+    "customerId": "C002",
+    "orderDate": "2025-02-16",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P017",
+        "productName": "Shampoo",
+        "quantity": 1,
+        "unitPrice": 349,
+        "lineTotal": 349
+      },
+      {
+        "productId": "P013",
+        "productName": "Yoga Mat",
+        "quantity": 2,
+        "unitPrice": 899,
+        "lineTotal": 1798
+      },
+      {
+        "productId": "P015",
+        "productName": "Resistance Bands",
+        "quantity": 2,
+        "unitPrice": 549,
+        "lineTotal": 1098
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 3245,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0130",
+    "customerId": "C037",
+    "orderDate": "2025-11-02",
+    "status": "PENDING",
+    "items": [
+      {
+        "productId": "P002",
+        "productName": "Bluetooth Speaker",
+        "quantity": 1,
+        "unitPrice": 1899,
+        "lineTotal": 1899
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 1899,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0131",
+    "customerId": "C018",
+    "orderDate": "2025-08-15",
+    "status": "PENDING",
+    "items": [
+      {
+        "productId": "P014",
+        "productName": "Skipping Rope",
+        "quantity": 2,
+        "unitPrice": 299,
+        "lineTotal": 598
+      },
+      {
+        "productId": "P020",
+        "productName": "Green Tea",
+        "quantity": 2,
+        "unitPrice": 299,
+        "lineTotal": 598
+      },
+      {
+        "productId": "P014",
+        "productName": "Skipping Rope",
+        "quantity": 2,
+        "unitPrice": 299,
+        "lineTotal": 598
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 1794,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0132",
+    "customerId": "C028",
+    "orderDate": "2025-02-26",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P019",
+        "productName": "Coffee Beans",
+        "quantity": 2,
+        "unitPrice": 449,
+        "lineTotal": 898
+      },
+      {
+        "productId": "P017",
+        "productName": "Shampoo",
+        "quantity": 3,
+        "unitPrice": 349,
+        "lineTotal": 1047
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 1945,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0133",
+    "customerId": "C001",
+    "orderDate": "2025-04-15",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P007",
+        "productName": "Steel Bottle",
+        "quantity": 1,
+        "unitPrice": 599,
+        "lineTotal": 599
+      },
+      {
+        "productId": "P009",
+        "productName": "Cotton Bedsheet",
+        "quantity": 2,
+        "unitPrice": 1299,
+        "lineTotal": 2598
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 3197,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0134",
+    "customerId": "C012",
+    "orderDate": "2025-03-08",
+    "status": "PENDING",
+    "items": [
+      {
+        "productId": "P018",
+        "productName": "Sunscreen",
+        "quantity": 3,
+        "unitPrice": 499,
+        "lineTotal": 1497
+      },
+      {
+        "productId": "P008",
+        "productName": "Ceramic Mug",
+        "quantity": 3,
+        "unitPrice": 349,
+        "lineTotal": 1047
+      }
+    ],
+    "discount": 100,
+    "totalAmount": 2444,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0135",
+    "customerId": "C026",
+    "orderDate": "2025-01-22",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P001",
+        "productName": "Wireless Mouse",
+        "quantity": 2,
+        "unitPrice": 799,
+        "lineTotal": 1598
+      },
+      {
+        "productId": "P003",
+        "productName": "USB-C Hub",
+        "quantity": 2,
+        "unitPrice": 1499,
+        "lineTotal": 2998
+      }
+    ],
+    "discount": 100,
+    "totalAmount": 4496,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0136",
+    "customerId": "C019",
+    "orderDate": "2025-02-28",
+    "status": "PENDING",
+    "items": [
+      {
+        "productId": "P001",
+        "productName": "Wireless Mouse",
+        "quantity": 2,
+        "unitPrice": 799,
+        "lineTotal": 1598
+      },
+      {
+        "productId": "P006",
+        "productName": "Desk Organizer",
+        "quantity": 3,
+        "unitPrice": 499,
+        "lineTotal": 1497
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 3045,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0137",
+    "customerId": "C028",
+    "orderDate": "2025-02-24",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P014",
+        "productName": "Skipping Rope",
+        "quantity": 3,
+        "unitPrice": 299,
+        "lineTotal": 897
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 847,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0138",
+    "customerId": "C022",
+    "orderDate": "2025-04-24",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P006",
+        "productName": "Desk Organizer",
+        "quantity": 1,
+        "unitPrice": 499,
+        "lineTotal": 499
+      },
+      {
+        "productId": "P017",
+        "productName": "Shampoo",
+        "quantity": 3,
+        "unitPrice": 349,
+        "lineTotal": 1047
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 1546,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0139",
+    "customerId": "C023",
+    "orderDate": "2025-11-27",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P008",
+        "productName": "Ceramic Mug",
+        "quantity": 1,
+        "unitPrice": 349,
+        "lineTotal": 349
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 349,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0140",
+    "customerId": "C005",
+    "orderDate": "2025-04-01",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P016",
+        "productName": "Face Wash",
+        "quantity": 2,
+        "unitPrice": 199,
+        "lineTotal": 398
+      },
+      {
+        "productId": "P019",
+        "productName": "Coffee Beans",
+        "quantity": 3,
+        "unitPrice": 449,
+        "lineTotal": 1347
+      },
+      {
+        "productId": "P015",
+        "productName": "Resistance Bands",
+        "quantity": 3,
+        "unitPrice": 549,
+        "lineTotal": 1647
+      }
+    ],
+    "discount": 100,
+    "totalAmount": 3292,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0141",
+    "customerId": "C021",
+    "orderDate": "2025-03-19",
+    "status": "PENDING",
+    "items": [
+      {
+        "productId": "P003",
+        "productName": "USB-C Hub",
+        "quantity": 2,
+        "unitPrice": 1499,
+        "lineTotal": 2998
+      },
+      {
+        "productId": "P015",
+        "productName": "Resistance Bands",
+        "quantity": 3,
+        "unitPrice": 549,
+        "lineTotal": 1647
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 4645,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0142",
+    "customerId": "C023",
+    "orderDate": "2025-09-17",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P010",
+        "productName": "Running Shoes",
+        "quantity": 2,
+        "unitPrice": 2499,
+        "lineTotal": 4998
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 4948,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0143",
+    "customerId": "C005",
+    "orderDate": "2025-11-27",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P020",
+        "productName": "Green Tea",
+        "quantity": 3,
+        "unitPrice": 299,
+        "lineTotal": 897
+      }
+    ],
+    "discount": 100,
+    "totalAmount": 797,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0144",
+    "customerId": "C029",
+    "orderDate": "2025-10-20",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P007",
+        "productName": "Steel Bottle",
+        "quantity": 2,
+        "unitPrice": 599,
+        "lineTotal": 1198
+      },
+      {
+        "productId": "P020",
+        "productName": "Green Tea",
+        "quantity": 2,
+        "unitPrice": 299,
+        "lineTotal": 598
+      },
+      {
+        "productId": "P017",
+        "productName": "Shampoo",
+        "quantity": 1,
+        "unitPrice": 349,
+        "lineTotal": 349
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 2145,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0145",
+    "customerId": "C033",
+    "orderDate": "2025-11-27",
+    "status": "REFUNDED",
+    "items": [
+      {
+        "productId": "P002",
+        "productName": "Bluetooth Speaker",
+        "quantity": 1,
+        "unitPrice": 1899,
+        "lineTotal": 1899
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 1849,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0146",
+    "customerId": "C024",
+    "orderDate": "2025-07-10",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P013",
+        "productName": "Yoga Mat",
+        "quantity": 2,
+        "unitPrice": 899,
+        "lineTotal": 1798
+      },
+      {
+        "productId": "P011",
+        "productName": "Casual T-Shirt",
+        "quantity": 3,
+        "unitPrice": 699,
+        "lineTotal": 2097
+      }
+    ],
+    "discount": 100,
+    "totalAmount": 3795,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0147",
+    "customerId": "C005",
+    "orderDate": "2025-06-18",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P018",
+        "productName": "Sunscreen",
+        "quantity": 3,
+        "unitPrice": 499,
+        "lineTotal": 1497
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 1447,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0148",
+    "customerId": "C022",
+    "orderDate": "2025-02-11",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P005",
+        "productName": "Gel Pen Pack",
+        "quantity": 2,
+        "unitPrice": 129,
+        "lineTotal": 258
+      },
+      {
+        "productId": "P010",
+        "productName": "Running Shoes",
+        "quantity": 3,
+        "unitPrice": 2499,
+        "lineTotal": 7497
+      },
+      {
+        "productId": "P013",
+        "productName": "Yoga Mat",
+        "quantity": 1,
+        "unitPrice": 899,
+        "lineTotal": 899
+      }
+    ],
+    "discount": 100,
+    "totalAmount": 8554,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0149",
+    "customerId": "C036",
+    "orderDate": "2025-07-12",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P011",
+        "productName": "Casual T-Shirt",
+        "quantity": 1,
+        "unitPrice": 699,
+        "lineTotal": 699
+      },
+      {
+        "productId": "P017",
+        "productName": "Shampoo",
+        "quantity": 1,
+        "unitPrice": 349,
+        "lineTotal": 349
+      },
+      {
+        "productId": "P014",
+        "productName": "Skipping Rope",
+        "quantity": 3,
+        "unitPrice": 299,
+        "lineTotal": 897
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 1945,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0150",
+    "customerId": "C014",
+    "orderDate": "2025-06-24",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P007",
+        "productName": "Steel Bottle",
+        "quantity": 1,
+        "unitPrice": 599,
+        "lineTotal": 599
+      },
+      {
+        "productId": "P005",
+        "productName": "Gel Pen Pack",
+        "quantity": 1,
+        "unitPrice": 129,
+        "lineTotal": 129
+      }
+    ],
+    "discount": 0,
+    "totalAmount": 728,
+    "currency": "INR"
+  },
+  {
+    "_id": "O0001",
+    "customerId": "C007",
+    "orderDate": "2025-07-03",
+    "status": "PAID",
+    "items": [
+      {
+        "productId": "P020",
+        "productName": "Green Tea",
+        "quantity": 2,
+        "unitPrice": 299,
+        "lineTotal": 598
+      },
+      {
+        "productId": "P002",
+        "productName": "Bluetooth Speaker",
+        "quantity": 3,
+        "unitPrice": 1899,
+        "lineTotal": 5697
+      }
+    ],
+    "discount": 50,
+    "totalAmount": 6245,
+    "currency": "INR"
+  }
+]

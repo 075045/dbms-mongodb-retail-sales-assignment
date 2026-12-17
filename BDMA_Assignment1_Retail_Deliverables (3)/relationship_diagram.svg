@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650">
+<defs><style>.box{fill:#f5f8fc;stroke:#25476a;stroke-width:2;rx:14}.h{font:bold 22px Arial;fill:#16324f}.t{font:16px Arial;fill:#243746}.rel{stroke:#536d82;stroke-width:3;fill:none}.note{font:15px Arial;fill:#536d82}</style></defs>
+<rect width="1100" height="650" fill="#ffffff"/>
+<text x="550" y="42" text-anchor="middle" class="h" font-size="28">Retail Sales System — MongoDB Collection Relationships</text>
+<rect class="box" x="70" y="115" width="300" height="190"/><text class="h" x="220" y="150" text-anchor="middle">CUSTOMERS</text>
+<text class="t" x="95" y="188">_id (PK)</text><text class="t" x="95" y="218">name, email, phone</text><text class="t" x="95" y="248">city, segment, createdAt</text>
+<rect class="box" x="730" y="115" width="300" height="190"/><text class="h" x="880" y="150" text-anchor="middle">ORDERS</text>
+<text class="t" x="755" y="188">_id (PK)</text><text class="t" x="755" y="218">customerId (FK)</text><text class="t" x="755" y="248">orderDate, status, totalAmount</text><text class="t" x="755" y="278">items[] (embedded line items)</text>
+<rect class="box" x="730" y="405" width="300" height="170"/><text class="h" x="880" y="440" text-anchor="middle">PRODUCTS</text>
+<text class="t" x="755" y="478">_id (PK)</text><text class="t" x="755" y="508">name, category, unitPrice</text><text class="t" x="755" y="538">stockQty, active</text>
+<rect class="box" x="70" y="405" width="300" height="170"/><text class="h" x="220" y="440" text-anchor="middle">PAYMENTS</text>
+<text class="t" x="95" y="478">_id (PK)</text><text class="t" x="95" y="508">orderId (FK)</text><text class="t" x="95" y="538">paymentDate, method, amount, status</text>
+<path class="rel" d="M370 210 L730 210"/><text class="note" x="550" y="195" text-anchor="middle">1 customer → many orders</text>
+<path class="rel" d="M880 305 L880 405"/><text class="note" x="895" y="360">productId reference</text>
+<path class="rel" d="M730 255 C560 350 500 490 370 490"/><text class="note" x="535" y="390" text-anchor="middle">1 order → 0..many payments</text>
+<text class="note" x="550" y="620" text-anchor="middle">Order line items are embedded snapshots; product master and customer/payment entities are separate collections.</text>
+</svg>
